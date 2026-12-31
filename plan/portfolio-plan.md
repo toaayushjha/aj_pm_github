@@ -12,10 +12,10 @@
 ### Target Audiences & What They Need
 | Audience | Time Budget | What Convinces Them | Primary Entry Points |
 | :--- | :--- | :--- | :--- |
-| **PM VPs & Leaders** | ~90 seconds | Problem framing, non-goals, product tradeoffs, business/adoption lens, honest postmortems | `aj_pm_github` README → `dev-portal-mcp-rag-evals` README & ADR → AI Marketplace Strategy |
-| **AI PM Recruiters** | ~30 seconds | Credible hands-on artifacts across MCP, RAG evals, model benchmarking, and agents | Pinned repos + eval results tables |
-| **PM Network & Peers** | 5–10 minutes | Practical templates, reusable PM skills, reproducible eval harnesses | `templates/`, `pm-product-data-mcp-skills`, `gemma4-12b-pm-workbench` |
-| **Me in 6 Months** | Ongoing | Structured history of bets shipped, evals run, and deep-dives completed | `roadmap/2026-ai-pm-roadmap.md` + monthly deep-dive logs |
+| **PM VPs & Leaders** | ~90 seconds | Problem framing, non-goals, product tradeoffs, business/adoption lens, honest postmortems, and real AI-native daily leverage | `aj_pm_github` README → `dev-portal-mcp-rag-evals` README & ADR → [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) → AI Marketplace Strategy |
+| **AI PM Recruiters** | ~30 seconds | Credible hands-on artifacts across MCP, RAG evals, model benchmarking, agents, and daily PM AI workflows | Pinned repos + eval results tables + [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) |
+| **PM Network & Peers** | 5–10 minutes | Practical templates, reusable PM skills & AI workflows, reproducible eval harnesses | [`my_pm_os`](https://github.com/toaayushjha/my_pm_os), `templates/`, `pm-product-data-mcp-skills`, `gemma4-12b-pm-workbench` |
+| **Me in 6 Months** | Ongoing | Structured history of bets shipped, evals run, living PMOS skills codified, and deep-dives completed | `roadmap/2026-ai-pm-roadmap.md`, [`my_pm_os`](https://github.com/toaayushjha/my_pm_os), + monthly deep-dive logs |
 
 ---
 
@@ -23,17 +23,20 @@
 
 Rather than stuffing unrelated codebases into a single monorepo or scattering 20 tiny repos with no narrative, this portfolio uses a **Hub-and-Spoke multi-repo structure**:
 
-- **The Hub (`aj_pm_github`):** Holds the portfolio vision, plan, 6-month roadmap, strategy memos, deep-dive logs, and shared README/ADR/clean-room templates. Links directly to every standalone project repository.
+- **The Hub (`aj_pm_github`):** Holds the portfolio vision, plan, 6-month roadmap, strategy memos, deep-dive logs, and shared README/ADR/clean-room templates. Links directly to every standalone project repository and to the companion [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) repository.
+- **The Living Operating System ([`my_pm_os`](https://github.com/toaayushjha/my_pm_os) — Separate Antigravity Project):** A dedicated, continuously evolving repository capturing how I use AI in day-to-day PM work—reusable skills, prompt frameworks, workflow conventions, and operating playbooks—generalized in clean-room form and bidirectionally linked with `aj_pm_github` so anyone viewing the hub can explore the PMOS directly.
 - **The Spokes (Separate Project Repos):** Each standalone working build gets its own clean repository with independent dependencies, tests, commit history, and a standardized 7-part Senior AI PM README.
-- **GitHub Profile Front Door (`toaayushjha/toaayushjha` — optional quick add):** A concise 15-line profile README pinning `aj_pm_github` alongside the top working repos.
+- **GitHub Profile Front Door (`toaayushjha/toaayushjha` — optional quick add):** A concise 15-line profile README pinning `aj_pm_github` alongside the top working repos and [`my_pm_os`](https://github.com/toaayushjha/my_pm_os).
 
-### Planned 6-Pin Lineup
+### Planned 6-Pin Lineup (GitHub Profile) & Core Spokes
 1. **`aj_pm_github`** *(Hub — Live)*: Base repo, origin story, plan, strategy write-ups, roadmap, and shared templates.
 2. **`dev-portal-mcp-rag-evals`** *(Flagship — Phase 2)*: Clean-room Dev Portal MCP server + RAG evaluation harness over public API documentation.
-3. **`gemma4-12b-pm-workbench`** *(Live — Polish README)*: Local Gemma 4 12B vs. Claude Opus PM evaluation workbench.
-4. **`ProductTasteAgent_LearningEvals`** *(Live — Polish README)*: Product taste and agent learning evaluation project.
-5. **`pm-product-data-mcp-skills`** *(Phase 3)*: Generalized PM Agent/Claude Skills + synthetic SaaS/API analytics SQLite MCP server.
+3. **[`my_pm_os`](https://github.com/toaayushjha/my_pm_os)** *(Living PMOS — Separate Antigravity Project, Ongoing)*: Personal AI PM Operating System housing generalized skills, AI workflows, and daily PM operating patterns distilled from real work.
+4. **`gemma4-12b-pm-workbench`** *(Live — Polish README)*: Local Gemma 4 12B vs. Claude Opus PM evaluation workbench.
+5. **`ProductTasteAgent_LearningEvals`** *(Live — Polish README)*: Product taste and agent learning evaluation project.
 6. **`partner-integration-orchestrator`** *(Phase 4 — In-Flight)*: Clean-room B2B API partner onboarding orchestrator agent built incrementally in public.
+
+- **Companion Data-MCP Spoke (`pm-product-data-mcp-skills` — Phase 3):** Synthetic SaaS/API analytics SQLite MCP server and product-data workflows; designed to plug directly into [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) skills (can either stand alone as a linked spoke or rotate into the 6-pin lineup as repos mature).
 
 ### Future Separate Repos (Created Only When Ready to Ship)
 - `marketplace-app-recommender` — Marketplace app discovery and ranking experiment on a synthetic catalog.
@@ -72,17 +75,28 @@ Integration developers onboarding onto complex B2B APIs lose hours navigating ne
 
 ---
 
-## 4. Phased Execution Plan
+## 4. Companion Operating System: [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) (Separate Antigravity Project)
 
-| Phase | Target Window | Repos Touched | Concrete Deliverables |
-| :--- | :--- | :--- | :--- |
-| **Phase 1: Base & Spine** | Week 1 | `aj_pm_github` (new)<br/>`gemma4-12b-pm-workbench` (polish)<br/>`ProductTasteAgent_LearningEvals` (polish) | Launch `aj_pm_github` with README, plan, roadmap, and templates; add consistent PM Takeaways/Tradeoffs sections to existing repos; publish *Beyond API-Based Marketplaces* strategy memo inside `aj_pm_github` |
-| **Phase 2: Flagship Launch** | Weeks 2–3 | `dev-portal-mcp-rag-evals` (new) | PRD + ADR; working 4-tool MCP server on public API docs; 30–50 query RAG eval harness; baseline vs. v2 metrics table; architecture diagram & demo |
-| **Phase 3: PM Tooling** | Week 4 | `pm-product-data-mcp-skills` (new) | 3–5 reusable PM Skills + synthetic SQLite SaaS usage MCP server |
-| **Phase 4: Living Lab** | Months 2–6 | `partner-integration-orchestrator` (new)<br/>`aj_pm_github` (ongoing) | Incremental real commits on clean-room B2B partner onboarding agent; monthly deep-dive logs covering Fine-Tuning and Multi-Agent Architectures |
+Alongside standalone technical builds, real PM work regularly surfaces repeatable AI skills, agent instructions, review checklists, and ways of collaborating with AI. Those live in **[`toaayushjha/my_pm_os`](https://github.com/toaayushjha/my_pm_os)**—built and maintained as a separate Antigravity project and GitHub repository—rather than being buried inside ad-hoc chats or mixed into project codebases.
+
+### How `my_pm_os` Connects to `aj_pm_github`
+- **Bidirectional Cross-Linking:** `aj_pm_github` links prominently to [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) in its architecture diagram, repository index, and roadmap so anyone visiting the hub immediately sees how I run my day-to-day AI PM workflow. `my_pm_os` links back to [`aj_pm_github`](https://github.com/toaayushjha/aj_pm_github) (and relevant project repos like `pm-product-data-mcp-skills`) so readers can jump between the operating system and concrete engineering exhibits.
+- **Continuous Work-to-Public Distillation Loop:** Whenever a useful skill or AI operating pattern proves itself in real PM work, the underlying employer-agnostic workflow is rebuilt cleanly and added to `my_pm_os` as a reusable skill/playbook—driving authentic, ongoing commits over time.
+- **Strict Clean-Room Boundary:** Only abstract skills, generic schemas, and synthetic examples enter `my_pm_os`. Zero employer identifiers, internal specs, customer info, or proprietary prompts ever cross into the public repo.
 
 ---
 
-## 5. Quality & Clean-Room Guardrails
+## 5. Phased Execution Plan
 
-Every repository linked from `aj_pm_github` must satisfy [`templates/clean-room-checklist.md`](../templates/clean-room-checklist.md) and follow [`templates/repo-readme-template.md`](../templates/repo-readme-template.md) before being marked **Live**.
+| Phase | Target Window | Repos Touched | Concrete Deliverables |
+| :--- | :--- | :--- | :--- |
+| **Phase 1: Base & Spine** | Week 1 | `aj_pm_github` (new)<br/>`my_pm_os` (cross-link)<br/>`gemma4-12b-pm-workbench` (polish)<br/>`ProductTasteAgent_LearningEvals` (polish) | Launch `aj_pm_github` with README, plan, roadmap, and templates; cross-link [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) bidirectionally; add consistent PM Takeaways/Tradeoffs sections to existing repos; publish *Beyond API-Based Marketplaces* strategy memo inside `aj_pm_github` |
+| **Phase 2: Flagship Launch** | Weeks 2–3 | `dev-portal-mcp-rag-evals` (new) | PRD + ADR; working 4-tool MCP server on public API docs; 30–50 query RAG eval harness; baseline vs. v2 metrics table; architecture diagram & demo |
+| **Phase 3: PMOS & PM Tooling** | Week 4 | `my_pm_os` (separate Antigravity project)<br/>`pm-product-data-mcp-skills` (new)<br/>`aj_pm_github` (sync links) | Flesh out [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) (reusable PM AI skills, conventions, and workflows) + ship synthetic SQLite SaaS usage MCP server in `pm-product-data-mcp-skills` |
+| **Phase 4: Living Lab & PMOS Evolution** | Months 2–6 | `partner-integration-orchestrator` (new)<br/>`my_pm_os` (ongoing)<br/>`aj_pm_github` (ongoing) | Incremental real commits on clean-room B2B partner onboarding agent; ongoing clean-room skill additions to [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) from daily PM work; monthly deep-dive logs covering Fine-Tuning and Multi-Agent Architectures |
+
+---
+
+## 6. Quality & Clean-Room Guardrails
+
+Every repository linked from `aj_pm_github` (including [`my_pm_os`](https://github.com/toaayushjha/my_pm_os)) must satisfy [`templates/clean-room-checklist.md`](../templates/clean-room-checklist.md) and follow [`templates/repo-readme-template.md`](../templates/repo-readme-template.md) before being marked **Live**.

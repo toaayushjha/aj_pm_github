@@ -45,8 +45,9 @@ flowchart TD
     Hub --> R1["gemma4-12b-pm-workbench<br/>[LIVE] Local vs Frontier Model PM Evals"]
     Hub --> R2["ProductTasteAgent_LearningEvals<br/>[LIVE] Product Taste & Agent Learning Evals"]
     Hub --> R3["dev-portal-mcp-rag-evals<br/>[NEXT FLAGSHIP] Clean-Room Dev Portal MCP + RAG Eval Harness"]
-    Hub --> R4["pm-product-data-mcp-skills<br/>[PLANNED] Reusable PM Skills + Synthetic Data MCP"]
-    Hub --> R5["partner-integration-orchestrator<br/>[IN-FLIGHT] B2B API Partner Onboarding Agent"]
+    Hub --> R4["my_pm_os (PMOS)<br/>[IN-FLIGHT / LIVING] AI PM Operating System, Skills & Daily Workflows"]
+    Hub --> R5["pm-product-data-mcp-skills<br/>[PLANNED] Synthetic Product-Data SQLite MCP & Analytics Workflows"]
+    Hub --> R6["partner-integration-orchestrator<br/>[IN-FLIGHT] B2B API Partner Onboarding Agent"]
 ```
 
 ---
@@ -57,11 +58,12 @@ flowchart TD
 | :--- | :--- | :--- | :--- |
 | [`gemma4-12b-pm-workbench`](https://github.com/toaayushjha/gemma4-12b-pm-workbench) | **Live** | 100% local evaluation comparing Google Gemma 4 12B vs. Claude Opus across writing, orchestration, coding, summarizing, and multimodal tasks | Model evaluation rigor, cost/privacy tradeoffs |
 | [`ProductTasteAgent_LearningEvals`](https://github.com/toaayushjha/ProductTasteAgent_LearningEvals) | **Live** | Evaluation and learning loop exploring product taste in agent workflows | Applying product judgment directly to agent evals |
+| [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) *(PMOS)* | **In-Flight (Living System)** | My personal AI PM Operating System (built as a separate Antigravity project): clean-room reusable skills, workflows, and AI operating patterns distilled from day-to-day PM work | How I actually operate with AI daily—practical, reusable, continuously updated |
 | `dev-portal-mcp-rag-evals` | **Up Next (Flagship)** | Clean-room Dev Portal MCP server + 30–50 query RAG evaluation harness on public API docs | End-to-end AI PM: PRD, tool design, retrieval evals, v1→v2 iteration |
-| `pm-product-data-mcp-skills` | **Planned** | Generalized PM Agent/Claude Skills + synthetic SaaS/API analytics SQLite MCP | Forkable PM workflow automation |
+| `pm-product-data-mcp-skills` | **Planned** | Synthetic SaaS/API analytics SQLite MCP server + product-data workflows (pairs with [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) skills) | Forkable PM data tooling and MCP workflow automation |
 | `partner-integration-orchestrator` | **In-Flight** | Clean-room B2B API partner integration orchestrator agent built in public | Agentic workflow design, state handling, and real ongoing commits |
 
-*(Future standalone repos—such as marketplace app recommendation, account-health knowledge synthesis, fine-tuning vs. RAG experiments, and multi-agent evaluation patterns—will be created and linked here only when they have real working artifacts.)*
+*(Future standalone repos—such as marketplace app recommendation, account-health knowledge synthesis, fine-tuning vs. RAG experiments, and multi-agent evaluation patterns—will be created and linked here only when they have real working artifacts. [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) is maintained as a separate Antigravity project and cross-linked bidirectionally with `aj_pm_github`.)*
 
 ---
 
@@ -69,8 +71,8 @@ flowchart TD
 
 The full multi-phase blueprint and living tracker live in this repository:
 
-- **[`plan/portfolio-plan.md`](plan/portfolio-plan.md)** — Full portfolio strategy, 6-repo lineup, flagship `dev-portal-mcp-rag-evals` specification, and 4-phase rollout plan.
-- **[`roadmap/2026-ai-pm-roadmap.md`](roadmap/2026-ai-pm-roadmap.md)** — Living tracker of **Done / In-Flight / Next** (including Fine-Tuning and Multi-Agent Architectures) and monthly deep-dive log.
+- **[`plan/portfolio-plan.md`](plan/portfolio-plan.md)** — Full portfolio strategy, linked repo lineup (including [`my_pm_os`](https://github.com/toaayushjha/my_pm_os)), flagship `dev-portal-mcp-rag-evals` specification, and 4-phase rollout plan.
+- **[`roadmap/2026-ai-pm-roadmap.md`](roadmap/2026-ai-pm-roadmap.md)** — Living tracker of **Done / In-Flight / Next** (including [`my_pm_os`](https://github.com/toaayushjha/my_pm_os), Fine-Tuning, and Multi-Agent Architectures) and monthly deep-dive log.
 - **[`templates/repo-readme-template.md`](templates/repo-readme-template.md)** — The 7-part Senior AI PM README structure shared across every linked repository.
 - **[`templates/adr-tradeoffs-template.md`](templates/adr-tradeoffs-template.md)** — Lightweight Architecture & Product Decision Record (ADR) template for documenting tradeoffs.
 - **[`templates/clean-room-checklist.md`](templates/clean-room-checklist.md)** — Pre-publish IP hygiene and anti-signal checklist.
@@ -79,10 +81,10 @@ The full multi-phase blueprint and living tracker live in this repository:
 
 | Phase | Goal | Key Outputs |
 | :--- | :--- | :--- |
-| **Phase 1: Base & Spine** | Establish the hub and align existing repos | Launch `aj_pm_github` (this repo), add executive PM takeaways to existing live repos, publish AI Marketplace Strategy memo |
+| **Phase 1: Base & Spine** | Establish the hub and align existing repos | Launch `aj_pm_github` (this repo), add executive PM takeaways to existing live repos, cross-link [`my_pm_os`](https://github.com/toaayushjha/my_pm_os), publish AI Marketplace Strategy memo |
 | **Phase 2: Flagship Build** | Ship the #1 working proof of AI PM + technical depth | `dev-portal-mcp-rag-evals`: PRD, 4-tool MCP server on public API docs, 30–50 query RAG eval harness, baseline vs. v2 results |
-| **Phase 3: PM Tooling** | Publish high-utility artifacts for PM peers | `pm-product-data-mcp-skills`: generalized PM skills + synthetic SaaS analytics MCP |
-| **Phase 4: Build-in-Public Lab** | Sustain authentic momentum over 6 months | Incremental builds on `partner-integration-orchestrator` + monthly deep-dives on Fine-Tuning & Multi-Agent Architectures |
+| **Phase 3: PMOS & PM Tooling** | Publish daily AI PM operating system & data tooling for peers | Flesh out and cross-link [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) (reusable PM AI skills & workflows) + `pm-product-data-mcp-skills` (synthetic SaaS analytics MCP) |
+| **Phase 4: Build-in-Public Lab** | Sustain authentic momentum over 6 months | Incremental builds on `partner-integration-orchestrator`, continuous clean-room additions to [`my_pm_os`](https://github.com/toaayushjha/my_pm_os) from real PM work, and monthly deep-dives on Fine-Tuning & Multi-Agent Architectures |
 
 ---
 
